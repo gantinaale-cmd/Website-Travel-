@@ -1,0 +1,429 @@
+body {
+    margin: 0;
+    background-color: #000; /* Biar kalo video gagal load, gak putih silau */
+}
+
+#myVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1; /* Supaya video ada di belakang tulisan */
+}
+
+/* Reset standar biar gak ada margin sisa */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'sans-serif';
+    overflow-x: hidden;
+}
+
+/* 1. Video Background Tetap di Belakang */
+#myVideo {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    object-fit: cover;
+    z-index: -1; /* Supaya di bawah konten */
+}
+
+/* 2. Navbar biar Berbaris Kesamping */
+.navbar-wrapper {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.4); /* Gelap transparan */
+    backdrop-filter: blur(5px); /* Tambahan efek kaca buram biar elegan */
+    padding: 15px 0;
+    transition: transform 0.3s ease;
+}
+
+.navbar-wrapper.navbar-hidden {
+    transform: translateY(-100%);
+}
+
+.navbar-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 1.5rem;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px; /* Kita pakai gap aja, lebih rapi daripada margin */
+    align-items: center;
+}
+
+.menu li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    color: #00f0ff;
+}
+
+/* Biar tombol login lebih kelihatan beda dari menu lain */
+.btn-login {
+    background: #00f0ff;
+    color: #000 !important;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* 3. Hero Section di Tengah Layar */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 0 10%;
+}
+
+.hero-box h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero-box p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.hero-box a {
+    color: white;
+    border: 2px solid white;
+    padding: 10px 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-box a:hover {
+    background: white;
+    color: black;
+}
+
+/* 4. Section Tentang */
+.tentang {
+    background: #f4f4f4;
+    padding: 100px 10%;
+}
+
+.tentang-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.img-hover {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)); /* Gelapin dikit videonya */
+    /* ... sisa css lo ... */
+}
+
+.video-bg {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1; /* Supaya dia di paling belakang */
+}
+
+/*gunung*/
+        /* --- Aturan untuk Container biar kontennya ke tengah --- */
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* --- Section Gunung --- */
+.gunung {
+    background: #ffffff; /* Tambahkan background putih biar video tertutup */
+    padding: 80px 10%; /* Samakan jarak pinggirnya dengan section tentang */
+}
+
+.gunung-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px; /* Perlebar sedikit jarak antar kotaknya */
+}
+
+.gunung-box .box {
+    background: #ffffff; /* Warna kotak card-nya */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2); /* Pertegas sedikit bayangannya */
+    border-radius: 15px;
+    overflow: hidden; /* Kunci rahasia biar gambar gak keluar dari kotak melengkung */
+    transition: 0.3s; /* Efek transisi kalau mau diklik/didekati mouse */
+}
+
+.gunung-box .box:hover {
+    transform: translateY(-10px); /* Efek melayang saat mouse diarahkan */
+}
+
+.gunung-box img {
+    width: 100%;
+    height: 200px; /* Samakan tinggi semua gambar */
+    object-fit: cover; /* Biar gambar gak gepeng */
+}
+
+.gunung-box .desc {
+    padding: 20px;
+    text-align: center; /* Teks ke tengah */
+}
+
+.gunung-box .desc h2 {
+    color: #333;
+    font-size: 20px;
+}
+
+@media (max-width: 575px) {
+    .gunung-box {
+        gap: 40px;
+    }
+}
+
+/*crew*/
+        /* --- Aturan untuk Container biar kontennya ke tengah --- */
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* --- Section Gunung --- */
+.crew {
+    background: #ffffff; /* Tambahkan background putih biar video tertutup */
+    padding: 80px 10%; /* Samakan jarak pinggirnya dengan section tentang */
+}
+
+.crew-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px; /* Perlebar sedikit jarak antar kotaknya */
+}
+
+.crew-box .box {
+    background: #ffffff; /* Warna kotak card-nya */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2); /* Pertegas sedikit bayangannya */
+    border-radius: 50%;
+    overflow: hidden; /* Kunci rahasia biar gambar gak keluar dari kotak melengkung */
+    transition: 0.3s; /* Efek transisi kalau mau diklik/didekati mouse */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 260px;
+    height: 260px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.crew-box .box:hover {
+    transform: translateY(-10px); /* Efek melayang saat mouse diarahkan */
+}
+
+.crew-box img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* Biar gambar gak gepeng */
+    border-radius: 50%;
+}
+
+.crew-box .desc {
+    padding: 20px;
+    text-align: center; /* Teks ke tengah */
+}
+
+.crew-box .desc h2 {
+    color: #333;
+    font-size: 20px;
+}
+
+@media (max-width: 575px) {
+    .crew-box {
+        gap: 40px;
+    }
+}
+
+/*Footer*/
+footer{
+    margin-top: 0;
+    padding: 60px 0 25px;
+    background: linear-gradient(180deg, #0f172a 0%, #020617 100%);
+    color: white;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+footer .container {
+    width: min(1400px, 96%);
+}
+
+.footer-box{
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.2fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.footer-box h2{
+    margin-bottom: 14px;
+    font-size: 22px;
+}
+
+.footer-box p{
+    line-height: 1.7;
+    font-size: 15px;
+    color: #cbd5e1;
+}
+
+.footer-box .box{
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.footer-box .social{
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-box  .social a{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+    background: rgba(255, 255, 255, 0.08);
+    transition: 0.25s ease;
+}
+
+.footer-box .social a:hover{
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+.footer-box .box:nth-child(2){
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-box .box:nth-child(2) h2{
+    margin-bottom: 0;
+}
+
+.footer-box .box:nth-child(2) a{
+    text-decoration: none;
+    font-size: 15px;
+    color: #e2e8f0;
+    transition: 0.2s ease;
+}
+
+.footer-box .box:nth-child(2) a:hover{
+    color: #38bdf8;
+}
+
+.footer-box .box:nth-child(3) p{
+    margin-bottom: 12px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.copyright{
+    margin-top: 28px;
+    text-align: center;
+    border-top: 1px solid rgba(148, 163, 184, 0.25);
+    padding-top: 18px;
+}
+
+.copyright p{
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+.copyright p span{
+    font-weight: bold;
+}
+
+@media (max-width: 900px) {
+    footer .container {
+        width: 94%;
+    }
+
+    .footer-box {
+        grid-template-columns: 1fr;
+    }
+}
+/*Footer*/
+
+/*Scroll Up*/
+.scroll-up{
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+    color: white;
+    border-radius: 100%;
+    display: grid;
+    place-items: center;
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    opacity: 0;
+    transition: all 0.5s ease;
+}
+
+.scroll-up.scroll-active{
+    opacity: 1;
+}
+/*Scroll Up*/
+/*Pop up*/
+.img-hover {
+  width: 360px;
+  max-width: 100%;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 6px 10px rgba(0,0,0,0.25);
+}
+
+.img-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 18px rgba(0,0,0,0.35);
+}
+/*Pop up*/

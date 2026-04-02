@@ -1,0 +1,29 @@
+/* 1. Desain Tombol Hamburger */
+.btn-hamburger {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 35px; /* Ukuran ikon */
+    cursor: pointer;
+    margin-left: auto; /* Mendorong tombol mentok ke kanan layar */
+    display: block;
+}
+
+/* 2. Ubah Layout Menu Menjadi Dropdown (Tumpuk ke Bawah) */
+.menu {
+    display: flex;
+    flex-direction: column; /* Mengubah menu berjajar dari kiri-kanan jadi atas-bawah */
+    position: absolute; /* Membuat menu melayang (dropdown) */
+    top: 80px; /* Jarak dari atas layar */
+    right: 5%; /* Posisi di sebelah kanan */
+    background: rgba(0, 0, 0, 0.85); /* Background gelap transparan */
+    padding: 25px;
+    border-radius: 10px;
+    gap: 20px; /* Jarak antar teks menu */
+    align-items: center; /* Teks di tengah */
+}
+
+/* 3. Aturan WAJIB agar atribut 'hidden' bisa mematikan Flexbox */
+.menu[hidden] {
+    display: none !important;
+}
